@@ -1,11 +1,11 @@
 resource "aws_instance" "example" {
-  ami           = local.ami_id
-  instance_type = lookup(var.instance_type, local.environment)
+  ami                    = local.ami_id
+  instance_type          = lookup(var.instance_type, local.environment)
   vpc_security_group_ids = [aws_security_group.allow_tls.id]
 
   tags = {
-    Name = "${var.project}-${local.environment}"
-    Project = "roboshop"
+    Name        = "${var.project}-${local.environment}"
+    Project     = "roboshop"
     Environment = local.environment
   }
 }

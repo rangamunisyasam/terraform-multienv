@@ -1,7 +1,7 @@
 variable "instance_type" {
-    type = string
+  type = string
 }
 
 variable "environment" {
-    type = string
+  type = string
 }
